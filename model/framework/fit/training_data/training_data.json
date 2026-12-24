@@ -1,0 +1,37 @@
+{
+  "eos_id": "eos6ost",
+  "slug": "reinvent4-libinvent",
+  "task": "Sampling",
+  "subtask": "Generation",
+  "status": "pointers_only",
+  "caveat": "The authors published the training file. It has 27,109,265 rows, because each of its 1,344,708 molecules is cut into scaffold and side groups in several ways.",
+  "licence_note": "The Zenodo deposit is CC BY 4.0. The molecules come from ChEMBL 27; CC BY-SA 3.0 is kept from the October record.",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "none",
+  "data_match": "none",
+  "libraries": [
+    {
+      "name": "libinvent-chembl27",
+      "status": "pointer",
+      "dataset_role": "generative-training",
+      "dataset": "Lib-INVENT training set: ChEMBL 27 molecules cut into scaffold and side groups (chembl_train.gz)",
+      "n_compounds": 1344708,
+      "label_type": "none",
+      "reason_code": "public_dataset",
+      "reason": "Public file on Zenodo (693 MB), so it is linked.",
+      "dataset_url": "https://zenodo.org/records/6627127/files/chembl_train.gz",
+      "data_license": "CC-BY-SA-3.0",
+      "data_license_source": "https://chembl.gitbook.io/chembl-interface-documentation/about",
+      "data_license_basis": "database-terms",
+      "evidence": "The shipped libinvent.prior is identical to the one in the REINVENT4 deposit (Zenodo 15641297, md5 fea30c29); the REINVENT4 paper (PMC10882833) gives ChEMBL 27 and the Lib-INVENT paper as its source. Rows and molecules counted in the file (md5 eb532727).",
+      "confidence": "high",
+      "note": "Molecules used to test DRD2 were removed by the authors."
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and tables)",
+    "collected": "October 2026",
+    "converted": "2026-12-24"
+  }
+}
