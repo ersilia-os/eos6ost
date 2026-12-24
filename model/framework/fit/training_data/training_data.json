@@ -4,7 +4,7 @@
   "task": "Sampling",
   "subtask": "Generation",
   "status": "pointers_only",
-  "caveat": "The authors published the training file. It has 27,109,265 rows, because each of its 1,344,708 molecules is cut into scaffold and side groups in several ways.",
+  "caveat": "The linked file is not the exact training set. It is the full sliced ChEMBL 27 set (27,109,265 rows), with the DRD2 compounds the paper removed before training. The final list was not published, and the REINVENT 4 prior is a different training run from the paper's model.",
   "licence_note": "The Zenodo deposit is CC BY 4.0. The molecules come from ChEMBL 27; CC BY-SA 3.0 is kept from the October record.",
   "label_origin": "none",
   "negatives": "none",
@@ -25,8 +25,8 @@
       "data_license_source": "https://chembl.gitbook.io/chembl-interface-documentation/about",
       "data_license_basis": "database-terms",
       "evidence": "The shipped libinvent.prior is identical to the one in the REINVENT4 deposit (Zenodo 15641297, md5 fea30c29); the REINVENT4 paper (PMC10882833) gives ChEMBL 27 and the Lib-INVENT paper as its source. Rows and molecules counted in the file (md5 eb532727).",
-      "confidence": "high",
-      "note": "Molecules used to test DRD2 were removed by the authors."
+      "confidence": "medium",
+      "note": "The paper removed DRD2 compounds before training, but this file still has them, for example haloperidol and risperidone. The deposit holds the same file twice, as chembl_train.gz and purged_chembl_sliced.smi.gz (same md5). Each of the 1,344,708 molecules is cut into scaffold and side groups in several ways."
     }
   ],
   "migration": {
